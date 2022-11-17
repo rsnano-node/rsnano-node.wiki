@@ -34,6 +34,8 @@ Look at the FFI function rsn_rep_weights_get_rep_amounts
 
 ##  How to use callbacks
 Look at rsnanocallbacks.cpp
+- Wrap the callback in a struct and impl Drop which deletes the Callback
+- Catch C++ Excpetions in the adapter functions!
 
 ## How to port inheritence
 * Refactor is-a to has-a
