@@ -1,11 +1,11 @@
-Every Monday we work as a team on RsNano in the style of "Remote Mob Programming".
+On Mondays we work as a team on RsNano in the style of "Remote Mob Programming".
 If you ever wanted to get into Rust programming or into Nano development, then this is a great opportunity to get started. The goal of these sessions is to make it easier for new contributors to get into RsNano and to align as a team.
 
 ## What is mob programming?
 If you haven't heard of "Mob Programming" yet, then I can recommend this quick introduction: https://www.youtube.com/watch?v=MhyCrP80Qc0
 
 ## When?
-* On most Mondays from 7:00 UTC to 10:00 UTC and from 12:00 UTC to 15:00 UTC
+* Mondays from 7:00 UTC to 10:00 UTC and from 12:00 UTC to 15:00 UTC
 * A maximum of 4 participants can join at the same time.
 * The mobbing sessions are announced on RsNano's Discord server: https://discord.gg/kBwvAyxEWE
 
