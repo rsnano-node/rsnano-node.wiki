@@ -10,7 +10,6 @@ If you haven't heard of "Mob Programming" yet, then I can recommend this quick i
 * The mobbing sessions are announced on RsNano's Discord server: https://discord.gg/kBwvAyxEWE
 
 ## What do I need to join?
-If you would like to join our on stream mobbing session, you need:
 * Mac or Linux
 * A webcam + microphone
 * An IDE of your choice for Rust
