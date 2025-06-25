@@ -8,7 +8,7 @@ This is how it works:
 - This nano node has to have the genesis key in it's wallet and PoW disabled
 - It crates 50k random account keys
 - It sends 100m nano from genesis to one of the test accounts
-- Then it publishes 500k random sends and receives between the test accounts
+- Then it publishes 500k random sends and receives between the test accounts. A new block is only created if the previous got confirmed.
 - It waits for all 500k blocks to be confirmed (via websocket feedback)
 - If a block isn't confirmed within 10s it gets republished
 
