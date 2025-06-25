@@ -53,7 +53,7 @@ enable = true
 
 ```
 5. Start the node in the test network (RsNano: `cd main && cargo run --release -- --network=test node run`, nano_node: `./nano_node --network=test --daemon`)
-5. Add the genesis key to the node's wallet via RPC (`wallet_create` and `wallet_add`). `This has to be done only once`
+5. Add the genesis key to the node's wallet via RPC (`wallet_create` and `wallet_add`). _This has to be done only once._
 5. Open another terminal and load the bash file again: `source activate.sh`
 6. Go into the nanospam source folder of RsNano: `cd tools/nanospam`
 7. Start the spam tool: cargo run --release
