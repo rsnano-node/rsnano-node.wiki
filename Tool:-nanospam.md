@@ -16,7 +16,7 @@ Because PoW is disabled, creating blocks is very fast. On my old and slow laptop
 
 ## Running it
 1. create the bash file `activate.sh` with the required env vars:
-```
+```bash
 export NANO_TEST_GENESIS_BLOCK='{
     "type": "open",
     "source": "B0311EA55708D6A53C75CDBF88300259C6D018522FE3D4D0A242E431F9E8B6D0",
@@ -34,7 +34,7 @@ export NANO_TEST_EPOCH_2_RECV="0"
 2. Load the bash file: `source activate.sh`
 3. Make sure that the ledger is empty: `rm ~/NanoTest/data.ldb`. _This has to be done before each spam run!_
 4. Ensure the node config file exists `~/NanoTest/config-node.toml`:
-```
+```toml
 [node]
 allow_local_peers = true
 bandwidth_limit = 0
