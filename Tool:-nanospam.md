@@ -10,6 +10,7 @@ This is how it works:
 - It sends 100m nano from genesis to one of the test accounts
 - Then it publishes 500k random sends and receives between the test accounts
 - It waits for all 500k blocks to be confirmed (via websocket feedback)
+- If a block isn't confirmed within 10s it gets republished
 
 
 Because PoW is disabled, creating blocks is very fast. On my old and slow laptop it can consistently create 51k bps on a single core.
