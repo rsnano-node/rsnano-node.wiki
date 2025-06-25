@@ -64,3 +64,11 @@ If you would like to know how fast your computer can generate blocks on a single
 cd tools/nanospam/
 cargo test --release -- --nocapture --ignored benchmark
 ```
+It will output something like this:
+```running 1 test
+Created 50000 blocks. 53958 bps
+Created 50000 blocks. 53827 bps
+Created 50000 blocks. 53793 bps
+Created 50000 blocks. 53779 bps
+Created 50000 blocks. 53717 bps
+```
