@@ -50,7 +50,6 @@ enable = true
 
 [rpc]
 enable = true
-enable_sign_hash = true
 
 ```
 5. Start the node in the test network (RsNano: `cd main && cargo run --release -- --network=test node run`, nano_node: `./nano_node --network=test --daemon`)
