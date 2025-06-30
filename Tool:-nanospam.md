@@ -11,7 +11,6 @@ This is how it works:
 - Then it publishes 1 million blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
 - It waits for all blocks to be confirmed (via websocket feedback)
 - If a block isn't confirmed within 10s it gets republished
-- If the backlog is >50k blocks, it pauses block creation
 
 
 Because PoW is disabled, creating blocks is very fast. On my old and slow laptop it can consistently create 51k bps on a single core.
