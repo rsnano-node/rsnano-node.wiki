@@ -6,9 +6,9 @@ This tool is still early work and rough to work with, but it can already be used
 This is how it works:
 - It connects to a local running nano node in the test network via the default port and the websocket port.
 - This nano node has to have the genesis key in its wallet and PoW disabled
-- It crates 50k random account keys
+- It crates 500k random account keys
 - It sends 100m nano from genesis to one of the test accounts
-- Then it publishes 2 million blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
+- Then it publishes 4 million blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
 - It waits for all blocks to be confirmed (via websocket feedback)
 - If a block isn't confirmed within 10s it gets republished
 
@@ -47,6 +47,9 @@ database_backend = "lmdb"
 [node.websocket]
 address = "::1"
 enable = true
+
+[node.bounded_backlog]
+enable = false
 
 [rpc]
 enable = true
