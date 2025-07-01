@@ -1,5 +1,5 @@
 ## Overview
-Nanospam creates random blocks (without PoW) and sends them as fast as possible to a local test node.
+Nanospam creates random blocks (without PoW) and sends them with increasing BPS to a local test node.
 
 This tool is still early work and rough to work with, but it can already be used for measuring node performance.
 
@@ -8,9 +8,10 @@ This is how it works:
 - This nano node has to have the genesis key in its wallet and PoW disabled
 - It crates 500k random account keys
 - It sends 100m nano from genesis to one of the test accounts
-- Then it publishes 4 million blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
+- Then it publishes random blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
 - It waits for all blocks to be confirmed (via websocket feedback)
 - If a block isn't confirmed within 10s it gets republished
+- It starts with 3000 bps and increases by 1000 bps every 2 minutes
 
 
 Because PoW is disabled, creating blocks is very fast. On my old and slow laptop it can consistently create 51k bps on a single core.
