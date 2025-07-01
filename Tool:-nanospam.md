@@ -11,7 +11,7 @@ This is how it works:
 - Then it publishes random blocks (random sends and receives between the test accounts). A new block is only created if the previous got confirmed.
 - It waits for all blocks to be confirmed (via websocket feedback)
 - If a block isn't confirmed within 10s it gets republished
-- It starts with 4000 bps and increases by 1000 bps every 2 minutes
+- It starts with 4000 bps and increases by 500 bps every 2 minutes
 
 
 Because PoW is disabled, creating blocks is very fast. On my old and slow laptop it can consistently create 51k bps on a single core.
